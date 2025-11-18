@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# 微信小程序及开发工具相关忽略项
+miniprogram_npm/
+.vscode/
+project.private.config.json
+cloudfunctions/**/node_modules/
+cloudfunctions/**/dist/
+Thumbs.db
+.idea/
+*.swp
